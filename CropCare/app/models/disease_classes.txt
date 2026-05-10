@@ -1,0 +1,32 @@
+Apple Scab
+Corn Gray Leaf Spot
+Grape Black Rot
+Peach Bacterial Spot
+Pepper (Bell) Bacterial Spot
+Tomato Early Blight
+Tomato Late Blight
+Tomato Leaf Mold
+Potato Late Blight
+Strawberry Leaf Scorch
+Apple Rust
+Apple Black Rot
+Citrus Greening (Huanglongbing, HLB)
+Corn Common Rust
+Corn Northern Leaf Blight
+Grape Leaf Blight
+Grape Black Measles (Esca Complex)
+Garlic White Rot
+Eggplant (Brinjal) Leaf Spot
+Squash Powdery Mildew
+Strawberry Leaf Spot
+Tomato Septoria Leaf Spot
+Tomato Spider Mite Damage
+Tomato Bacterial Spot
+Tomato Mosaic Virus (ToMV)
+Potato Early Blight
+Potato Black Scurf (Rhizoctonia Canker)
+Wheat Leaf Rust
+Rice Blast
+Rice Sheath Blight
+Sunflower Downy Mildew
+Soybean Rust

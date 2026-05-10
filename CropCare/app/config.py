@@ -1,0 +1,2 @@
+weather_api_key = "9d7cde1f6d07ec55650544be1631307e"
+gemini_api_key = "AIzaSyDLOMBGXxSORhgD3inmUcp1v6YXwHix6dg"
